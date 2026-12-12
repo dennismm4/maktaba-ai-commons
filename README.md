@@ -1,5 +1,13 @@
 # Maktaba AI Commons — Prototype 01: Knowledge Withdrawal Test
 
+## Project Vision
+
+Maktaba AI Commons is an open-source initiative to help African public libraries build, operate and govern their own AI-powered knowledge services. It aims to make locally relevant information more accessible, including in English and Kiswahili, while reducing dependence on external commercial AI providers.
+
+Its central innovation is the **Library Independence Kit**: a proposed collection of tools and practices that will enable libraries to manage their knowledge sources, control what AI systems can retrieve, operate locally and offline, and maintain or replace their technology without vendor lock-in.
+
+**Current progress:** Prototype 01 demonstrates one foundational capability: a library operator can approve or withdraw knowledge sources, and those decisions remain enforced by the local retrieval system after restart. Generative AI integration, multilingual evaluation and broader community-governance capabilities are planned development stages.
+
 **Status:** standalone local demo, **not** an AI chatbot, not a production multi-user library service.
 
 ## What it proves
