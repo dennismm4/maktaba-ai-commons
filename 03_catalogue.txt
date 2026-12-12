@@ -1,0 +1,3 @@
+Community Library Catalogue Notes
+
+A library catalogue helps readers find books by title, author and subject. A librarian can record whether a book is available for borrowing. If a book is not listed in the catalogue, the system should not claim that it is available. A source citation should identify the catalogue record used to answer the reader.

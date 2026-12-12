@@ -1,0 +1,3 @@
+Solar Study Notes
+
+A small solar panel converts sunlight into electrical energy. A charge controller helps manage power supplied to a battery. In a library learning exercise, students can compare the brightness of a lamp powered by a charged battery with the brightness of a lamp connected directly to a panel. The exercise should be supervised and use low-voltage educational equipment.
