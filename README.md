@@ -80,8 +80,5 @@ python app.py
 - Source licence information is entered by the operator; no automated copyright verification.
 - Do not imply that retrieval checks alone guarantee a future model cannot reveal withdrawn information. Model integration needs independent testing.
 
-## Mozilla Fellowship proof
-
-A reviewer can run the tests, search an approved source, withdraw it, verify that search no longer retrieves it, then restart and verify persistence. Demonstrating these **specific and limited** properties is more credible than presenting it as a finished community-owned AI system.
 
 © Maktaba AI Commons prototype authors. All **three original sample texts** and this README are dedicated under CC0-1.0. The software source is provided under the MIT License in `LICENSE`.
